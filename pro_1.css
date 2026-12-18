@@ -1,0 +1,536 @@
+
+h1{
+	/*
+	background-color: #00bbff;
+	*/
+	background: linear-gradient(
+		90deg,
+		#00bbff,
+		#0066cc
+	);
+
+	display: flex;
+	margin-bottom: 20px;
+
+	justify-content: center;
+	color: white;
+	padding: 10px;
+	border-radius: 10px;
+
+	box-shadow: 
+		0 4px 12px
+		rgba(0, 0, 0, 0.2);
+}
+
+h1 span{
+	margin-right: auto;
+}
+
+h1 a{
+	margin-left: 30px;
+}
+
+body{
+	text-align: center;
+
+	background-color: #f0f8ff;
+
+	font-family: 
+		"Yu Gothic",
+		sans-serif;
+
+	max-width: 1200px;
+
+	margin: 0 auto;
+
+	padding: 20px;
+}
+
+input{
+	width: 250px;
+}
+
+textarea{
+	width: 400px;
+	max-width: 90%;
+	height: 100px;
+}
+
+button{
+
+	padding: 10px 20px;
+
+	cursor: pointer;
+
+	border-radius: 10px;
+
+	border: none;
+
+	transition: 0.2s;
+
+}
+
+button:hover{
+
+	transform: scale(1.03);
+	
+}
+
+#board{
+	margin-top: 20px;
+}
+
+.post{
+	width: 500px;
+	max-width: 90%;
+	margin: 20px auto;
+	padding: 15px;
+
+	/*
+	border: 2px solid #00bbff;
+	*/
+	border-left: 5px solid #00bbff;
+	border-radius: 30px;
+
+	background-color: #f5fbff;
+
+	box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+
+	transition: 0.3s;
+
+	animation: fadeIn 0.5s;
+
+	overflow: hidden;
+}
+
+.post:hover{
+
+	transform: translateY(-8px);
+
+	box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.delete-btn{
+	background-color: #ff4d4d;
+	color: white;
+
+	border: none;
+
+	border-radius: 5px;
+
+	/*
+	padding: 5px 10px;
+	*/
+
+	cursor: pointer;
+}
+
+.delete-btn:hover{
+
+	background-color: #e60000;
+
+}
+
+.post p:first-of-type{
+	color: rgb(90, 89, 89);
+	font-size: 13px;
+}
+
+#post-count{
+
+	display: block;
+
+	width: fit-content;
+
+	margin: 20px auto;
+
+	font-weight: bold;
+
+	color: #0066cc;
+
+	background-color: white;
+
+	padding: 10px;
+
+	border-radius: 10px;
+
+	box-shadow: 
+		0 2px 6px rgba(0, 0, 0, 0.1);
+
+}
+
+.post h2{
+	display: inline-block;
+
+	background-color: #00bbff;
+
+	color: white;
+
+	padding: 5px 10px;
+
+	border-radius: 20px;
+
+	font-size: 16px;
+
+	margin-bottom: 10px;
+}
+
+.message-text{
+
+	line-height: 1.8;
+
+	word-break: break-word;
+
+}
+
+#btn{
+
+	background-color: #00bbff;
+
+	color: white;
+
+	border: none;
+
+	border-radius: 8px;
+
+	padding: 10px 20px;
+
+	cursor: pointer;
+
+	transition: 0.3s;
+}
+
+#btn:hover{
+
+	background-color: #09d;
+
+}
+
+input,
+textarea{
+
+	padding: 10px;
+	
+	border-radius: 8px;
+
+	border: 1px solid #ccc;
+
+}
+
+input:focus,
+textarea:focus{
+
+	outline: none;
+
+	border-color: #00bbff;
+
+}
+
+@keyframes fadeIn{
+
+	from{
+
+		opacity: 0;
+
+	}
+
+	to{
+
+		opacity: 1;
+
+	}
+
+}
+
+.edit-btn{
+
+	background-color: #ff9900;
+
+	color: white;
+
+	border: none;
+
+	border-radius: 5px;
+
+	cursor: pointer;
+
+}
+
+.edit-btn:hover{
+
+	background-color: #e68a00;
+
+}
+
+.post h3{
+
+	word-break: break-word;
+	
+}
+
+.like-count{
+
+	font-weight: bold;
+
+	color: #ff9900;
+	
+}
+
+.like-btn{
+
+	background-color: #4caf50;
+
+	color: white;
+
+	border: none;
+
+	border-radius: 5px;
+
+	cursor: pointer;
+
+}
+
+.like-btn:hover{
+
+	background-color: #388e3c;
+	
+}
+
+@media (max-width: 600px){
+
+	.post{
+
+		width: 90%;
+		
+		padding: 10px;
+
+		border-radius: 20px;
+
+	}
+
+	input{
+
+		width: 90%;
+
+	}
+
+	textarea{
+
+		width: 90%;
+
+	}
+
+	button{
+
+		display: block;
+
+		width: 90%;
+
+		margin: 10px auto;
+		
+		font-size: 16px;
+
+		padding: 12px;
+
+	}
+
+	h1{
+
+		font-size: 24px;
+
+	}
+
+	.post h2{
+
+		font-size: 14px;
+
+	}
+
+	.post h3{
+
+		font-size: 18px;
+
+		word-break: break-word;
+
+	}
+
+	.message-text{
+
+		font-size: 16px;
+
+		word-break: break-word;
+
+	}
+
+	.post p:first-of-type{
+
+		font-size: 12px;
+
+	}
+
+	body{
+
+		padding: 10px;
+
+	}
+
+}
+
+.theme{
+
+	display: inline-block;
+
+	background-color: #eef7ff;
+
+	color: #0066cc;
+
+	padding: 4px 10px;
+
+	border-radius: 20px;
+
+	font-size: 13px;
+
+	font-weight: bold;
+	
+}
+
+.form-area{
+
+	background-color: white;
+
+	padding: 20px;
+
+	border-radius: 20px;
+
+	box-shadow: 
+		0 3px 10px rgba(0, 0, 0, 0.1);
+
+	margin-bottom: 30px;
+
+}
+
+#all-theme-btn,
+#chat-theme-btn,
+#invest-theme-btn,
+#game-theme-btn,
+#love-theme-btn{
+
+	background-color: white;
+
+	border: 2px solid #00bbff;
+
+	color: #0066cc;
+
+	font-weight: bold;
+
+}
+
+#all-theme-btn:hover,
+#chat-theme-btn:hover,
+#invest-theme-btn:hover,
+#game-theme-btn:hover,
+#love-theme-btn:hover{
+
+	background-color: #00bbff;
+
+	color: white;
+
+}
+
+.search-area{
+
+	background-color: white;
+
+	padding: 20px;
+
+	border-radius: 20px;
+
+	box-shadow: 
+		0 3px 10px rgba(0, 0, 0, 0.1);
+
+	margin: 20px 0;
+
+}
+
+#search{
+
+	width: 300px;
+
+	max-width: 90%;
+	
+}
+
+h2.section-title{
+
+	color: #0066cc;
+
+	margin-bottom: 15px;
+
+}
+
+.theme-area{
+
+	background-color: white;
+
+	padding: 20px;
+
+	border-radius: 20px;
+
+	box-shadow: 
+		0 3px 10px rgb(0, 0, 0, 0.1);
+
+	margin-bottom: 20px;
+	
+}
+
+.setting-area{
+
+	background-color: white;
+
+	padding: 20px;
+
+	border-radius: 20px;
+
+	box-shadow: 
+		0 3px 10px rgba(0, 0, 0, 0.1);
+
+	margin: 20px 0;
+
+}
+
+select{
+
+	padding: 10px;
+
+	border-radius: 10px;
+
+	border: 1px solid #ccc;
+
+	background-color: white;
+
+	font-size: 16px;
+
+	cursor: pointer;
+
+}
+
+select:focus{
+
+	outline: none;
+
+	border-color: #00bbff;
+
+
+}
+
+.form-area:hover,
+.search-area:hover,
+.theme-area:hover,
+.setting-area:hover{
+
+	box-shadow: 
+		0 6px 15px rgba(0, 0, 0, 0.15);
+
+	transition: 0.3s;
+	
+}

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+	<head>
+		<title>HTMLのポートフォリオ</title>
+		<link rel="stylesheet" href="pro_1.css">
+	</head>
+	<body>
+	 	<h1>
+			かんたん掲示板
+		</h1>
+
+
+		<h2 class="section-title">
+			🏷️ テーマ
+		</h2>
+
+		<div class="theme-area">
+
+			<select id="theme">
+
+				<option>雑談</option>
+
+				<option>投資</option>
+
+				<option>ゲーム</option>
+
+				<option>恋愛</option>
+				
+			</select>
+
+			<button id="all-theme-btn">
+				すべて
+			</button>
+
+			<button id="chat-theme-btn">
+				雑談
+			</button>
+
+			<button id="invest-theme-btn">
+				投資
+			</button>
+
+			<button id="game-theme-btn">
+				ゲーム
+			</button>
+
+			<button id="love-theme-btn">
+				恋愛
+			</button>
+
+		</div>
+
+		<p id="post-count">投稿数：0件</p>
+
+		<h2 class="section-title">
+			📝 投稿する
+		</h2>
+		<div class="form-area">
+
+			<label for="name">名前</label>
+			<input type="text" id="name">
+
+			<button id="save-name-btn">
+				ニックネーム保存
+			</button>
+
+			<br><br>
+
+			<label for="message">内容</label>
+			<textarea id="message"></textarea>
+
+			<br><br>
+
+			<button id="btn">投稿</button>
+
+		</div>
+
+		<hr>
+
+		<h2 class="section-title">
+			🔍 投稿を検索
+		</h2>
+
+		<input
+			type="text"
+			id="search"
+			placeholder="投稿を検索..."
+		>
+
+		<div class="search-area">
+		
+			<button id="search-btn">
+				検索
+			</button>
+
+			<button id="name-search-btn">
+				名前検索
+			</button>
+
+			<button id="message-search-btn">
+				メッセージ検索
+			</button>
+
+			<button id="reset-btn">
+				全件表示
+			</button>
+
+		</div>
+
+		<h2 class="section-title">
+			⚙️ 表示設定
+		</h2>
+
+		<div class="setting-area">
+			
+			<button id="newest-btn">
+				新しい順
+			</button>
+
+			<button id="oldest-btn">
+				古い順
+			</button>
+
+			<button id="dark-mode-btn">
+				🌙　ダークモード
+			</button>
+
+		</div>
+
+		<div id="board"></div>
+
+		<script src="pro_1.js"></script>
+
+	</body>
+</html>
