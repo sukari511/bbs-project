@@ -319,8 +319,9 @@ newestBtn.onclick = function(){
 
     messages.forEach(function(post){
 
-        board.innerHTML +=
-            createPostHTML(post);
+        board.appendChild(
+            createPostElement(post)
+        );
 
         /*
         board.innerHTML += `
@@ -381,8 +382,9 @@ oldestBtn.onclick = function(){
 
     messages.forEach(function(post){
 
-        board.innerHTML +=
-            createPostHTML(post);
+        board.appendChild(
+            createPostElement(post)
+        );
 
         /*
         board.innerHTML += `
@@ -583,10 +585,19 @@ btn.addEventListener("click", function() {
 
     let nextNumber = 1;
 
-    if(message.length > 0){
+    if(messages.length > 0){
 
+        /*
         nextNumber =
             messages[messages.length - 1].number + 1;
+        */
+
+        nextNumber = Math.max(
+            ...messages.map(function(post){
+                return post.number;
+            })
+        ) + 1;
+
     }
 
     const post = {
@@ -608,8 +619,9 @@ btn.addEventListener("click", function() {
     console.log(message);
     */
 
-    board.innerHTML +=
-        createPostHTML(post);
+    board.appendChild(
+        createPostElement(post)
+    );
 
     /*
     board.innerHTML += `
@@ -723,8 +735,9 @@ updatePostCount();
 
 savedMessages.forEach(function(msg){
 
-    board.innerHTML +=
-        createPostHTML(msg);
+    board.appendChild(
+        createPostElement(msg)
+    );
 
     /*
     board.innerHTML +=`
@@ -999,8 +1012,52 @@ function filterTheme(themeName){
 
 }
 
-function createPostHTML(post){
+function createPostElement(post){
 
+    const div = document.createElement("div");
+    div.className = "post";
+
+    const h2 = document.createElement("h2");
+    h2.textContent = `No.${post.number}`;
+
+    const h3 = document.createElement("h3");
+    h3.textContent = post.name;
+
+    const theme = document.createElement("p");
+    theme.className = "theme";
+    theme.textContent = `🏷️ ${post.theme || "雑談"}`;
+
+    const date = document.createElement("p");
+    date.textContent = post.date;
+
+    const message = document.createElement("p");
+    message.className = "message-text";
+    message.textContent = post.message;
+
+    const likeBtn = document.createElement("button");
+    likeBtn.className = "like-btn";
+    likeBtn.textContent = `👍 ${post.likes || 0}`;
+
+    const editBtn = document.createElement("button");
+    editBtn.className = "edit-btn";
+    editBtn.textContent = "編集";
+
+    const deleteBtn = document.createElement("button");
+    deleteBtn.className = "delete-btn";
+    deleteBtn.textContent = "削除";
+
+    div.appendChild(h2);
+    div.appendChild(h3);
+    div.appendChild(theme);
+    div.appendChild(date);
+    div.appendChild(message);
+    div.appendChild(likeBtn);
+    div.appendChild(editBtn);
+    div.appendChild(deleteBtn);
+
+    return div;
+
+    /*
     return `
         <div class="post">
             <h2>No.${post.number}</h2>
@@ -1029,5 +1086,6 @@ function createPostHTML(post){
             </button>
         </div>
     `;
+    */
 
 }
